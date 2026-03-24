@@ -1,0 +1,20 @@
+[
+  {
+    "name": "python-safe-editing-skill-baseline",
+    "path": "skills/python-safe-editing/SKILL.md",
+    "contains": [
+      "Python Safe Editing",
+      "helper-module",
+      "skill-handoff",
+      "installer-managed"
+    ]
+  },
+  {
+    "name": "host-routing-skill-baseline",
+    "path": "skills/host-routing/SKILL.md",
+    "contains": [
+      "Host Routing",
+      "OpenCode host integration details remain unverified."
+    ]
+  }
+]

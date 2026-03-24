@@ -1,0 +1,55 @@
+[
+  {
+    "name": "opencode-direct-edit-low-risk-python",
+    "context": {
+      "instruction": "Fix the typo in the docstring.",
+      "target_path": "/tmp/sample.py",
+      "selection_line_count": 1
+    },
+    "expected": {
+      "strategy": "direct-edit",
+      "execution": "direct-edit",
+      "helper": false,
+      "reasons": [
+        "integration-point-assumed",
+        "host-verification-missing"
+      ]
+    }
+  },
+  {
+    "name": "opencode-helper-module-explicit-marker",
+    "context": {
+      "instruction": "Insert after marker.",
+      "target_path": "/tmp/sample.py",
+      "operation_hint": "insert-after-marker",
+      "marker": "# SAFE-EDIT-HOOK",
+      "snippet_file": "/tmp/snippet.py"
+    },
+    "expected": {
+      "strategy": "safe-edit",
+      "execution": "helper-module",
+      "helper": true,
+      "reasons": [
+        "integration-point-assumed",
+        "host-verification-missing"
+      ]
+    }
+  },
+  {
+    "name": "opencode-skill-handoff-freeform-risky-python",
+    "context": {
+      "instruction": "Rewrite this Python workflow.",
+      "target_path": "/tmp/sample.py",
+      "selection_line_count": 50
+    },
+    "expected": {
+      "strategy": "safe-edit",
+      "execution": "skill-handoff",
+      "helper": false,
+      "reasons": [
+        "integration-point-assumed",
+        "host-verification-missing"
+      ]
+    }
+  }
+]

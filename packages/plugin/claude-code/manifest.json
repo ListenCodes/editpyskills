@@ -1,0 +1,5 @@
+{
+  "host": "claude-code",
+  "status": "baseline-repo-local",
+  "notes": "Repo-managed installer metadata for verified baseline assets only."
+}

@@ -1,0 +1,6 @@
+{
+  "host": "opencode",
+  "status": "unverified",
+  "integration_state": "assumed-partial",
+  "notes": "Plugin/custom-tool-first rebuild baseline. Installer-managed OpenCode operational states may advance through explicit OPENCODE_CONFIG_DIR evidence, generated bridge config, and installer-managed plugins/ assets while this plugin manifest remains conservative and claim-gated."
+}

@@ -1,0 +1,7 @@
+.claude/
+.claude_tmp_*.py
+.tmp-*/
+tmp_*.py
+dist/
+__pycache__/
+*.pyc
